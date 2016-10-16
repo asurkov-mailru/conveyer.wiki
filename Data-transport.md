@@ -1,4 +1,4 @@
-#Conveyer Data.#
+#RunnerData.#
 
 For transport data special class **Class RunnerData** is designed.
 ##Fields##
