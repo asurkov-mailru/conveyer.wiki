@@ -3,5 +3,5 @@ Welcome to the conveyer wiki!
 Conveyer framework support processing modules using single 'RunnerInterface' interface. The processing is performed in chain witin special working thread under TheraPoolExecutor subclass. Main aim is to put maximum low level work to the framework.
 
 Main features:
-- [special class](https://github.com/asurkov-mailru/conveyer/wiki/Data-transport)for intermodule data transprot,
+- [special class](https://github.com/asurkov-mailru/conveyer/wiki/Data-transport) for intermodule data transprot,
 - single XML configuration document with hierarhial congiguration element composition: every module (framework and application) settings (as XML element) is put within common document.
