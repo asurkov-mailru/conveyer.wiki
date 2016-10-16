@@ -4,4 +4,4 @@ Conveyer framework support processing modules using single 'RunnerInterface' int
 
 Main features:
 - [special class](https://github.com/asurkov-mailru/conveyer/wiki/Data-transport) for intermodule data transprot,
-- single XML configuration document with hierarhial congiguration element composition: every module (framework and application) settings (as XML element) is put within common document.
+- [single XML configuration document](https://github.com/asurkov-mailru/conveyer/wiki/Configuration) with hierarhial congiguration element composition: every module (framework and application) settings (as XML element) is put within common document.
